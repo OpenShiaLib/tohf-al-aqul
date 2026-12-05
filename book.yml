@@ -1,0 +1,20 @@
+slug: tohf-al-aqul
+source_id: 11705
+source_key: "11705-ar-thf"
+title:
+  original: "تحف العقول عن آل الرسول صلي الله عليه و آله"
+  en: "Tohf al-Aqul"
+author:
+  original: "الحسن بن علي ابن شعبة الحراني"
+language: "ar"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
