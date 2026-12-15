@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "الحسن بن علي ابن شعبة الحراني",
-  "volumes": 1
+  "volumes": 1,
+  "exports": "single"
 }
