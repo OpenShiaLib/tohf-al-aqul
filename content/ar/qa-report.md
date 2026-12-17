@@ -5,10 +5,10 @@
 | metric | value |
 |---|---|
 | chapters | 27 |
-| blocks | 4504 |
-| source → extracted chars | 745,631 → 746,130 (0.0% lost) |
+| blocks | 2870 |
+| source → extracted chars | 655,966 → 655,988 (0.0% lost) |
 | print page markers | 450 |
-| footnote refs / bodies | 1232 / 1223 |
+| footnote refs / bodies | 1231 / 1229 |
 
 ## Blocking (0)
 
@@ -16,10 +16,10 @@
 
 ## Warnings (4)
 
-- 14 paragraph(s) shorter than 12 chars — check for fragments
+- 22 paragraph(s) shorter than 12 chars — check for fragments
 - 4 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: تعريف مرکز
-- 8 footnote reference(s) with no body (first: ch-009: ['2'])
+- 2 footnote reference(s) with no body (first: ch-008: ['15'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
